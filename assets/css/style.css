@@ -8666,3 +8666,11 @@ body {
 .wa-report-analysis+.wa-report-analysis{padding-top:18px;border-top:1px solid #e0e5da}
 @media(max-width:650px){.wa-session-tabs{width:100%}.wa-session-tab{flex:1;min-width:0;padding:10px 8px}.wa-session-actions{width:100%}.wa-session-actions .btn{flex:1 1 auto}}
 @media print{.wa-session-print .wa-print-analysis+ .wa-print-analysis{break-before:page}.wa-session-print .wa-print-analysis>h2{font-size:18px;margin-top:22px}.wa-session-print .print-section{break-inside:auto}}
+
+/* Restore the reference orbit animation on the home illustration only. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  #page-overview .orbital-art .orbital-ring { transform-origin: 221px 179px; animation: orbitalRotate 20s linear infinite !important; }
+  #page-overview .orbital-art .orbital-wave { transform-origin: 230px 190px; animation: waveFloat 5s ease-in-out infinite !important; }
+  #page-overview .orbital-art .orbital-dot { animation: dotFloat 4s ease-in-out infinite alternate !important; }
+  #page-overview .orbital-art .orbital-star { transform-origin: 371px 73px; animation: starPulse 3s ease-in-out infinite !important; }
+}
